@@ -1,0 +1,63 @@
+/* ---------- GLOBAL ---------- */
+body {
+  background-color: #f5f7fb;
+  color: #111827;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* ---------- NO PROVIDERS ---------- */
+.no-providers {
+  margin-top: 16px;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* ---------- PROVIDER LIST ---------- */
+.provider-list {
+  margin-top: 20px;
+}
+
+/* ---------- PROVIDER CARD ---------- */
+.provider-card {
+  background-color: #ffffff;
+  padding: 16px;
+  border-radius: 12px;
+  margin-bottom: 14px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.provider-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* ---------- TEXT ---------- */
+.provider-name {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.provider-card p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #374151;
+}
+
+/* ---------- LABELS ---------- */
+.label {
+  font-weight: 600;
+  margin-right: 6px;
+  color: #1f2937;
+}
+
+/* ---------- RATING ---------- */
+.rating {
+  margin-top: 8px;
+  font-weight: 600;
+  color: #f59e0b;
+}
+
